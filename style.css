@@ -1,0 +1,264 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --dark-purple: #7c84d8;
+  --light-purple: #e6e8ff;
+  --brand-purple: #616bd3;
+  --background: #dedfeb6f;
+  --shadow: rgba(128, 128, 128, 0.303);
+  --font: rgb(102, 102, 102);
+}
+body {
+  display: grid;
+  height: 100vh;
+  grid-template-columns: 300px auto;
+  grid-template-rows: 200px auto;
+  font-family: "Quicksand", sans-serif;
+  color: rgb(102, 102, 102);
+}
+
+nav {
+  background-color: var(--light-purple);
+  grid-row: 1/3;
+  color: var(--dark-purple);
+  padding: 20px;
+  display: grid;
+  gap: 3rem;
+  grid-template-rows: auto auto auto;
+  align-content: start;
+  box-shadow: 2px 0px 7px var(--shadow);
+}
+
+nav svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: var(--brand-purple);
+}
+header {
+  grid-column: 2/3;
+  box-shadow: 0px 3px 5px var(--shadow);
+}
+
+.branding {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: var(--brand-purple);
+}
+.branding span {
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+.branding svg {
+  width: 2.8rem;
+  height: 2.8rem;
+  fill: var(--brand-purple);
+}
+li {
+  list-style: none;
+}
+nav li {
+  margin-top: 1rem;
+}
+
+nav li a {
+  text-decoration: none;
+  color: var(--dark-purple);
+  font-size: 1.3rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-left: 0.4rem;
+}
+nav li a:hover {
+  color: #33386e;
+}
+
+.card svg,
+header svg {
+  width: 25px;
+  height: 25px;
+  fill: var(--font);
+}
+.search-bar {
+  background-color: var(--background);
+  border: none;
+  width: 600px;
+  height: 30px;
+  border-radius: 50px;
+}
+.top-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  padding: 1rem 2rem;
+  align-items: center;
+  gap: 1.5rem;
+}
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.top-header span {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding-right: 1rem;
+}
+
+.big-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.header-button {
+  text-decoration: none;
+  text-align: center;
+  background-color: var(--dark-purple);
+  color: white;
+  font-weight: 600;
+  font-family: "Quicksand", sans-serif;
+  font-size: 1rem;
+  width: 5.8rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 20px;
+}
+.header-button:hover {
+  filter: brightness(1.05);
+}
+
+
+
+.bottom-header img {
+  height: 80px;
+  width: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.bottom-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.2rem 2rem;
+}
+.welcome-msg span {
+  display: block;
+  font-weight: 700;
+}
+.welcome-msg span:nth-child(1) {
+  font-size: 0.9rem;
+}
+.welcome-msg span:nth-child(2) {
+  font-size: 1.3rem;
+}
+.button-container {
+  display: flex;
+  gap: 1.3rem;
+}
+
+main {
+  background-color: var(--background);
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  grid-template-rows: auto auto;
+  padding: 2rem 1.5rem;
+  gap: 2rem;
+  align-content: start;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+h3 {
+  font-size: 0.9rem;
+  margin-bottom: 0.1rem;
+}
+
+.card {
+  background-color: white;
+  border-radius: 7px;
+  box-shadow: 1px 1px 5px var(--shadow);
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  justify-content: space-between;
+}
+.projects {
+  grid-row: 1/-1;
+}
+.project-cards {
+  grid-row: 1/3;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.trending span {
+  display: block;
+}
+
+.icons-container {
+  margin-top: 0.7rem;
+  align-self: flex-end;
+  display: flex;
+  gap: 1.3rem;
+}
+
+.announcement-list li {
+  border-bottom: 1px solid lightgray;
+  margin-top: 1rem;
+}
+.announcement-list p {
+  margin-bottom: 0.8rem;
+}
+.announcement-list li:last-child {
+  border-bottom: none;
+}
+.announcement-list li:first-child {
+  margin-top: 0;
+}
+
+.announcement-list p {
+  margin-bottom: 1rem;
+  font-size: 0.8rem;
+}
+
+.trending-user span {
+  font-size: 0.8rem;
+}
+
+.trending-user {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+.trending-user:last-child {
+  margin-bottom: 0;
+}
+
+.projects .card {
+  border-left: 7px solid #ff93ca;
+}
